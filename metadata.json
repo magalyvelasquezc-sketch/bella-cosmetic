@@ -1,0 +1,6 @@
+{
+  "name": "Bella Cosmetics – Tienda Virtual",
+  "description": "Tienda virtual de cosméticos, cuidado facial, maquillaje y fragancias con catálogo interactivo, carrito de compras y dashboard administrativo integrado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
